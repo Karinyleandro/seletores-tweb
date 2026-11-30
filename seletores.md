@@ -2,12 +2,12 @@
 
 **1. Qual a diferença entre `.atividade.destaque` e `.atividade .destaque`?**
 
-* `.atividade.destaque` seleciona um único elemento que possui ambas as classes simultaneamente (`class="atividade destaque"`).
-* `.atividade .destaque` faz uso  do combinador descendente para selecionar um elemento com a classe `destaque` que esteja dentro (em um nível qualquer) de um elemento com a classe `atividade`.
+`.atividade.destaque` seleciona um único elemento que possui ambas as classes simultaneamente (`class="atividade destaque"`).
+`.atividade .destaque` faz uso  do combinador descendente para selecionar um elemento com a classe `destaque` que esteja dentro (em um nível qualquer) de um elemento com a classe `atividade`.
 
 **2. Por que `.atividade p` alcança nove elementos e `.atividade > p` alcança seis?**
 
-* `.atividade p` *(descendente)*seleciona todos os parágrafos (`<p>`) dentro de `.atividade`, não importa o nível de aninhamento (filhos, netos, etc.) — totalizando os 9 elementos.
+`.atividade p` *(descendente)*seleciona todos os parágrafos (`<p>`) dentro de `.atividade`, não importa o nível de aninhamento (filhos, netos, etc.) — totalizando os 9 elementos.
 * `.atividade > p` *(filho direto)* seleciona apenas os parágrafos (`<p>`) que são filhos diretos de `.atividade`, ignorando os que estiverem dentro de outras tags internas (como uma `<div>` ou `<section>`)  resultando nos 6 elementos.
 
 **3. Qual a diferença entre `+` e `~`? O que os elementos precisam ter em comum?**
